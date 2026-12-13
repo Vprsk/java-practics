@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class Java2Task {
 
-    static Scanner scanner= new Scanner(System.in);
+    static Scanner scanner = new Scanner(System.in);
 
     public static double task1(int n) {
         double sum = 0;
