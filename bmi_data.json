@@ -1,0 +1,37 @@
+[ {
+  "personName" : "Иванов",
+  "weight" : 70.0,
+  "height" : 1.75,
+  "bmi" : 22.857142857142858,
+  "category" : "NORMAL"
+}, {
+  "personName" : "Петрова",
+  "weight" : 50.0,
+  "height" : 1.6,
+  "bmi" : 19.531249999999996,
+  "category" : "NORMAL"
+}, {
+  "personName" : "Сидоров",
+  "weight" : 90.0,
+  "height" : 1.7,
+  "bmi" : 31.14186851211073,
+  "category" : "OBESE"
+}, {
+  "personName" : "Козлова",
+  "weight" : 154.0,
+  "height" : 69.0,
+  "bmi" : 22.73934047469019,
+  "category" : "NORMAL"
+}, {
+  "personName" : "Новиков",
+  "weight" : 198.0,
+  "height" : 67.0,
+  "bmi" : 31.00779683671196,
+  "category" : "OBESE"
+}, {
+  "personName" : "Новый пациент",
+  "weight" : 65.0,
+  "height" : 1.7,
+  "bmi" : 22.49134948096886,
+  "category" : "NORMAL"
+} ]
